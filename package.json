@@ -45,7 +45,7 @@
     "query-string": "^9.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-email": "^4.3.2",
+    "react-email": "^6.11.23",
     "react-hook-form": "^7.94.0",
     "recharts": "^2.15.4",
     "resend": "^6.51.2",
