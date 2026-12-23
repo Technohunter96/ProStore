@@ -61,7 +61,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3",
     "@prisma/client": "^6.19.3",
-    "@react-email/preview-server": "^4.3.2",
+    "@react-email/preview-server": "^5.2.11",
     "@types/jest": "^29.5.14",
     "@types/node": "^20.19.43",
     "@types/react": "^19",
